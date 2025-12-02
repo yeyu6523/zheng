@@ -1,0 +1,5 @@
+{
+  "name": "Isometric Sphere Demo",
+  "description": "A step-by-step interactive demonstration of drawing a sphere using isometric projection.",
+  "requestFramePermissions": []
+}
